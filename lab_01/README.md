@@ -41,7 +41,7 @@ b.	Изучите текущий файл running configuration.
 c.	Изучите файл загрузочной конфигурации (startup configuration), который содержится в энергонезависимом ОЗУ (NVRAM).
 Вопрос:
 Почему появляется это сообщение? - Ответ: не совсем понял вопрос, но вот мы скопировали из оперативной памяти конфиг:  
-<img width="700" height="713" alt="image" src="https://github.com/user-attachments/assets/7889889b-a718-4931-b56b-9e13cdfce5b5" />
+<img width="700" height="713" alt="image" src="https://github.com/user-attachments/assets/7889889b-a718-4931-b56b-9e13cdfce5b5" />  
 А вот мы его вывели:  
 <img width="700" height="713" alt="image" src="https://github.com/user-attachments/assets/a55be083-40fa-4c21-afae-ed1ca3a7ee3f" />
 
@@ -93,17 +93,14 @@ Switch# dir flash:
 <img width="700" height="708" alt="image" src="https://github.com/user-attachments/assets/ea4d4bcb-302f-47df-a8fe-efa76f4ff001" />
 
 Вопрос:
-Какое имя присвоено образу Cisco IOS?
-<img width="484" height="675" alt="image" src="https://github.com/user-attachments/assets/d3465e20-1bef-461f-9726-8a350b3c76b6" />
+Какое имя присвоено образу Cisco IOS? - Ответ: 2960-lanbasek9-mz.150-2.SE4.bin
 
 
+### Часть 2.Настройка базовых параметров сетевых устройств
 
+#### Шаг 1. Шаг 1. Настройте базовые параметры коммутатора  
 
-### Часть 2. Создание сети и настройка основных параметров устройства.
-<ul>
-  <li>Настройте базовые параметры коммутатора.</li>
-  <li>Настройте IP-адрес для ПК.</li>
-</ul>
+#### Шаг 1. Создайте сеть согласно топологии.
 
 ### Часть 3. Проверка сетевых подключений.
 <ul>
