@@ -145,7 +145,7 @@ d.	Настройте каналы виртуального соединения
 
 <img width="700" height="708" alt="image" src="https://github.com/user-attachments/assets/21ab9666-c58e-4005-90e7-dece5089747e" />  
 
-Далее по заданию пинг: 
+Далее по заданию пинг:  
 <img width="700" height="708" alt="image" src="https://github.com/user-attachments/assets/a9ac8ea8-452c-4b68-9e82-7d50dc715e96" />  
 
 Подключиться через telnet + сохранить конфиг + выйти через exit:  
